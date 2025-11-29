@@ -51,6 +51,6 @@
 | Backend      | Node.js, Express    |
 | Database     | MongoDB Atlas       |
 | PDF Gen      | pdfkit, nodemailer  |
-| Deployment   | GitHub + Railway    |
+| Deployment   | GitHub              |
 
 --
