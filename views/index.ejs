@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Gifted Veins — Blood Donation Network</title>
+  <link rel="icon" href="/img/favicon.ico" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/materialize.min.css" />
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+
+<body class="gv-light">
+
+  <header class="site-header">
+    <nav class="nav">
+      <div class="container nav-inner">
+
+        <a href="/" class="brand">
+          <div class="gv-logo">
+            <img src="/img/gifted-veins-logo.jpg" class="gv-logo-img" alt="Gifted Veins logo" />
+          </div>
+          <div class="brand-text">
+            <span class="brand-title">Gifted Veins</span>
+            <span class="brand-subtitle text-soft">Blood Donation Network</span>
+          </div>
+        </a>
+
+        <div class="nav-links">
+          <a href="/">Home</a>
+          <a href="/bank">Find donors</a>
+          <a href="/donate">Donate</a>
+        </div>
+
+        <div class="nav-actions">
+          <% if (user) { %>
+            <span class="nav-user muted small">Hi, <strong><%= user.name %></strong></span>
+            <a href="/logout" class="btn btn-ghost btn-small">Logout</a>
+          <% } else { %>
+            <a href="/donate" class="btn btn-primary btn-small">Become a donor</a>
+          <% } %>
+        </div>
+
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-overlay"></div>
+
+      <div class="container hero-inner">
+        <div class="hero-left">
+          <p class="hero-kicker">
+            <span class="material-icons" style="font-size: 14px;">verified</span>
+            Trusted blood donation platform
+          </p>
+
+          <h1>
+            Save lives with <span class="accent">every donation.</span>
+          </h1>
+
+          <p class="lead">
+            Gifted Veins connects nearby donors with hospitals and patients in real time —
+            simple, reliable and built for emergencies.
+          </p>
+
+          <div class="hero-actions">
+            <a href="/donate" class="btn btn-primary">
+              <i class="material-icons">favorite</i>
+              <span>Donate now</span>
+            </a>
+            <a href="/bank" class="btn btn-outline">
+              <i class="material-icons">search</i>
+              <span>Find donors</span>
+            </a>
+          </div>
+
+          <div class="stats">
+            <div class="stat-pill"><div class="stat-label">Total donors</div> <div class="stat-value">1,200+</div></div>
+            <div class="stat-pill"><div class="stat-label">Cities covered</div><div class="stat-value">80+</div></div>
+            <div class="stat-pill"><div class="stat-label">Avg. match time</div><div class="stat-value">15 mins</div></div>
+          </div>
+        </div>
+
+        <div class="hero-right">
+          <div class="card glass" style="padding: 0; overflow: hidden;">
+            <img src="/img/donate.jpg" alt="Doctor holding a blood bag" class="hero-image" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="home-section">
+      <div class="container">
+        <header class="section-header">
+          <p class="section-kicker text-soft">Why Gifted Veins</p>
+          <h2 class="page-header-title">Designed for real emergencies</h2>
+          <p class="page-header-subtitle">
+            We focus on speed, verified donors, and clear communication between families and hospitals.
+          </p>
+        </header>
+
+        <div class="cards-grid">
+          <article class="card feature-card">
+            <h3>Verified donors</h3>
+            <p class="muted">Each donor profile includes key information so hospitals can quickly validate and contact them.</p>
+          </article>
+          <article class="card feature-card">
+            <h3>Smart search</h3>
+            <p class="muted">Filter by blood group and city to instantly see people who are ready to donate near you.</p>
+          </article>
+          <article class="card feature-card">
+            <h3>Clear history</h3>
+            <p class="muted">Track donations and download official certificates anytime.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="home-section home-steps">
+      <div class="container">
+        <header class="section-header">
+          <p class="section-kicker text-soft">How it works</p>
+          <h2 class="page-header-title">Three simple steps</h2>
+        </header>
+
+        <div class="cards-grid">
+          <article class="card">
+            <div class="chip"><strong>1</strong> Register & donate</div>
+            <p class="muted">Become a donor once and update your donations anytime.</p>
+          </article>
+          <article class="card">
+            <div class="chip"><strong>2</strong> Get discovered</div>
+            <p class="muted">Hospitals and families find matched donors fast.</p>
+          </article>
+          <article class="card">
+            <div class="chip"><strong>3</strong> Share proof</div>
+            <p class="muted">Download or email donation certificates.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <span class="brand-title">Gifted Veins</span><br />
+        <span class="muted small">Saving lives, together.</span>
+      </div>
+      <div class="footer-links">
+        <a href="/bank">Find donors</a>
+        <a href="/donate">Donate</a>
+        <a href="/">Home</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/js/jquery.min.js"></script>
+  <script src="/js/materialize.min.js"></script>
+</body>
+</html>
